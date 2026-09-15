@@ -112,3 +112,6 @@ main{padding:2rem;max-width:1600px;margin:0 auto}.grid{display:grid;grid-templat
   .card-title{font-size:.73rem}
   .card-meta{font-size:.51rem}
 }
+
+/* === Cineteca Responsive v1.2-responsive.0: Admin desktop only === */
+@media(max-width:640px){#admin-open{display:none !important}}

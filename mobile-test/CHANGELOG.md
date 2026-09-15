@@ -1,11 +1,8 @@
-# Changelog
+# Cineteca v1.2-responsive.0
 
-## 1.2-mobile.3
-- Fixed local execution of the mobile frontend.
-- Removed the dependency on the external `@supabase/supabase-js` browser module for the public/mobile catalog.
-- Catalog loading now uses Supabase REST directly with the existing publishable key.
-- No database, Supabase schema, Edge Function, or catalog data changes.
-
-## v1.2-mobile.4
-- Fixed catalog loading error caused by the mobile/public build calling the Admin statistics updater without its DOM elements.
-- No Supabase/database changes.
+- Responsive desktop/mobile frontend based on the tested mobile.4 layout.
+- Desktop Admin restored and retained.
+- Admin button hidden on screens <= 640px; Admin remains available on desktop.
+- Supabase/Auth/Edge Function integration restored from the stable desktop frontend.
+- No database, schema, RLS, or Edge Function changes.
+- Mobile catalog behavior/layout preserved from v1.2-mobile.4.

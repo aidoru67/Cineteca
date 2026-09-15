@@ -16,3 +16,7 @@ The public catalog connects directly to the existing Supabase REST API. No local
 4. Test search, Generi, DVD, Saghe, Casuale, Filtri and a film detail.
 
 No Supabase/database changes are required for this frontend build.
+
+
+## v1.2-responsive.0
+Responsive frontend: desktop retains Admin; mobile hides Admin while keeping the same catalog and Supabase backend.
