@@ -2,7 +2,8 @@
 <html lang="it">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#1a1f2e">
 <title>La Mia Cineteca</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
@@ -22,10 +23,17 @@
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
       <input type="search" id="search" placeholder="Cerca titolo, regista…" autocomplete="off">
     </div>
-    <button class="genre-toggle" id="genre-toggle" type="button">Generi <span class="arrow">▾</span><span class="genre-badge" id="genre-badge">0</span></button>
-    <button class="genre-toggle dvd-toggle" id="dvd-toggle" type="button" aria-pressed="false">DVD</button><button class="genre-toggle saga-toggle" id="saga-toggle" type="button" aria-expanded="false">Saghe <span class="arrow">▾</span><span class="saga-badge" id="saga-badge">0</span></button><button class="genre-toggle random-toggle" id="random-film" type="button" title="Scegli un film casuale">🎲 Casuale</button><button class="genre-toggle advanced-toggle" id="advanced-toggle" type="button" aria-expanded="false">Filtri <span class="arrow">▾</span></button>
-    <span class="count" id="count"><span>0</span> film</span>
-    <button class="admin-open" id="admin-open" type="button" title="Amministrazione">⚙</button>
+    <div class="quick-filters">
+      <button class="genre-toggle" id="genre-toggle" type="button">Generi <span class="arrow">▾</span><span class="genre-badge" id="genre-badge">0</span></button>
+      <button class="genre-toggle dvd-toggle" id="dvd-toggle" type="button" aria-pressed="false">DVD</button>
+      <button class="genre-toggle saga-toggle" id="saga-toggle" type="button" aria-expanded="false">Saghe <span class="arrow">▾</span><span class="saga-badge" id="saga-badge">0</span></button>
+      <button class="genre-toggle random-toggle" id="random-film" type="button" title="Scegli un film casuale">🎲 Casuale</button>
+      <button class="genre-toggle advanced-toggle" id="advanced-toggle" type="button" aria-expanded="false">Filtri <span class="arrow">▾</span></button>
+    </div>
+    <div class="controls-status">
+      <span class="count" id="count"><span>0</span> film</span>
+      <button class="admin-open" id="admin-open" type="button" title="Amministrazione">⚙</button>
+    </div>
   </div>
   <div class="tags-panel" id="tags-panel"><div class="tags-inner" id="tags"></div></div>
   <div class="tags-panel" id="saga-panel"><div class="tags-inner" id="saga-tags"></div></div>
